@@ -1,0 +1,177 @@
+<!-- group.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Группа — ПИЖ-б-о-26</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Моя учебная группа</h1>
+
+        <!-- ДОБАВИЛА ЧЕКБОКС И БУРГЕР-МЕНЮ -->
+        <input type="checkbox" id="burger-toggle">
+        <label for="burger-toggle" class="burger">&#9776;</label>
+        <!-- КОНЕЦ БУРГЕР-МЕНЮ -->
+
+        <nav>
+            <ul>
+                <!--Добавила переход-->
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="friends.html">Друзья</a></li>
+                <li><a href="hobbies.html">Увлечения</a></li>
+                <li><a href="group.html">Группа</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>О группе</h2>
+            <!--ДОБАВИЛА КАРТИНКУ-->
+            <img src="images/group.jpg" alt="СКФУ" width="300">
+            <p>
+                Я учусь в группе <strong>ПИЖ-б-о-26</strong>. В нашей группе
+                много талантливых и целеустремлённых студентов. <br>
+                Мы вместе осваиваем программирование и стараемся помогать друг другу.
+            </p>
+
+            <h3>Список студентов</h3>
+            <div class="cards-container">
+                <div class="card">Пелагея</div>
+                <div class="card">Стас</div>
+                <div class="card">Артем</div>
+                <div class="card">Анна</div>
+            </div>
+
+            <!-- ДОБАВИЛА ТАБЛИЦУ ГРУППЫ -->
+            <h3>Таблица группы</h3>
+            <div class="table-scroll">
+                <table>
+                    <tr>
+                        <th>Студент</th>
+                        <th>Интересы</th>
+                    </tr>
+                    <tr>
+                        <td>Пелагея</td>
+                        <td>Рисование, скрапбукинг</td>
+                    </tr>
+                    <tr>
+                        <td>Стас</td>
+                        <td>Программирование, рисование</td>
+                    </tr>
+                    <tr>
+                        <td>Артем</td>
+                        <td>Разработка, программирование</td>
+                    </tr>
+                    <tr>
+                        <td>Анна</td>
+                        <td>Общение, чтение</td>
+                    </tr>
+                </table>
+            </div>
+            <!-- КОНЕЦ ТАБЛИЦЫ ГРУППЫ -->
+
+            <!-- ДОБАВИЛА ФИЛЬТР И ТАБЛИЦУ РАСПИСАНИЯ -->
+            <h3>Расписание занятий</h3>
+            <div class="table-filter">
+                <label for="day-filter">Фильтр по дню:</label>
+                <select id="day-filter">
+                    <option value="all">Все дни</option>
+                    <option value="mon">Понедельник</option>
+                    <option value="tue">Вторник</option>
+                </select>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <caption>Расписание на неделю</caption>
+                    <thead>
+                        <tr>
+                            <th>День</th>
+                            <th>Время</th>
+                            <th>Предмет</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Понедельник</td>
+                            <td>15:00 - 16:30</td>
+                            <td>Введение в программирование и алгоритмы</td>
+                        </tr>
+                        <tr>
+                            <td>16:50 - 18:20</td>
+                            <td>Информационные технологии и программирование</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Вторник</td>
+                            <td>8:00 - 9:30</td>
+                            <td>Физтческая культура и спорт</td>
+                        </tr>
+                        <tr>
+                            <td>9:40 - 11:10</td>
+                            <td>Алгебра</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">Среда - другие предметы</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- КОНЕЦ РАСПИСАНИЯ -->
+
+            <!-- ДОБАВИЛА ФОРМУ РЕГИСТРАЦИИ -->
+            <h3>Форма регистрации студента</h3>
+            <form action="#" method="POST" enctype="multipart/form-data">
+                <label for="reg-name">Имя:</label>
+                <input type="text" id="reg-name" name="name" required>
+
+                <label for="reg-surname">Фамилия:</label>
+                <input type="text" id="reg-surname" name="surname" required>
+
+                <label for="reg-birth">Дата рождения:</label>
+                <input type="date" id="reg-birth" name="birthdate" required>
+
+                <label for="reg-gender">Пол:</label>
+                <select id="reg-gender" name="gender" required>
+                    <option value="">-- Выберите --</option>
+                    <option value="female">Женский</option>
+                    <option value="male">Мужской</option>
+                </select>
+
+                <label for="reg-country">Страна:</label>
+                <select id="reg-country" name="country" required>
+                    <option value="russia">Россия</option>
+                    <option value="other">Другая</option>
+                </select>
+
+                <label for="reg-pass">Пароль:</label>
+                <input type="password" id="reg-pass" name="password" minlength="6" required>
+
+                <label for="reg-pass2">Подтверждение пароля:</label>
+                <input type="password" id="reg-pass2" name="password2" minlength="6" required>
+
+                <label for="reg-photo">Загрузка фото:</label>
+                <input type="file" id="reg-photo" name="photo" accept="image/*">
+
+                <label class="checkbox-label">
+                    <input type="checkbox" name="agree" class="custom-check" required>
+                    Согласен с правилами
+                </label>
+
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+            <!-- КОНЕЦ ФОРМЫ РЕГИСТРАЦИИ -->
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026, группа ПИЖ-б-о-26.</p>
+    </footer>
+</body>
+</html>
