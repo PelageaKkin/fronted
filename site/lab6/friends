@@ -1,0 +1,115 @@
+<!-- friends.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Друзья — Пелагея</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Мои друзья</h1>
+
+        <!-- ДОБАВИЛА ЧЕКБОКС И БУРГЕР-МЕНЮ -->
+        <input type="checkbox" id="burger-toggle">
+        <label for="burger-toggle" class="burger">&#9776;</label>
+        <!-- КОНЕЦ БУРГЕР-МЕНЮ -->
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="friends.html">Друзья</a></li>
+                <li><a href="hobbies.html">Увлечения</a></li>
+                <li><a href="group.html">Группа</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>О друзьях</h2>
+            <img src="images/friends.jpg" alt="Иллюстрация дружбы онлайн" width="300">
+
+            <p>
+                У меня есть три близкие подруги — <strong>Лиза</strong>,
+                <strong>Лера</strong> и <strong>Вика</strong>. <br>
+                Мы познакомились в интернете почти все и дружим онлайн. С Викой были одноклассниками.
+            </p>
+
+            <!-- ОБЕРТКА FLEXBOX ДЛЯ КАРТОЧЕК -->
+            <div class="friends-container">
+                <div class="friend-card">
+                    <h3>Лиза</h3>
+                    <ul>
+                        <li>Рисование</li>
+                        <li>Аниме</li>
+                    </ul>
+                </div>
+
+                <div class="friend-card">
+                    <h3>Лера</h3>
+                    <ul>
+                        <li>Игры</li>
+                        <li>Рисование</li>
+                    </ul>
+                </div>
+
+                <div class="friend-card">
+                    <h3>Вика</h3>
+                    <ul>
+                        <li>Чтение</li>
+                        <li>Игры</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- КОНЕЦ ОБЕРТКИ -->
+
+            <!-- ДОБАВИЛА ТАБЛИЦУ КОНТАКТОВ ДРУЗЕЙ -->
+            <h3>Контакты друзей</h3>
+            <div class="table-scroll">
+                <table>
+                    <caption>Контакты</caption>
+                    <thead>
+                        <tr>
+                            <th>Имя</th>
+                            <th>Телефон</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Лиза</td>
+                            <td>+7 (900) xxx xxx</td>
+                            <td>liza@example.com</td>
+                        </tr>
+                        <tr>
+                            <td>Лера</td>
+                            <td>+7 (900) xxx xxx</td>
+                            <td>lera@example.com</td>
+                        </tr>
+                        <tr>
+                            <td>Вика</td>
+                            <td>+7 (900) xxx xxx</td>
+                            <td>vika@example.com</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- КОНЕЦ ТАБЛИЦЫ -->
+        </section>
+
+        <hr>
+
+        <aside>
+            <h3>Интересный факт</h3>
+            <p>С двумя из них я виделась в реальности.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026, Пелагея. Все права защищены.</p>
+    </footer>
+</body>
+</html>
